@@ -23,4 +23,23 @@ Quickest way is with a Github login. It is free and gives access to contribute t
 - Triage and prioritize issues for development: 📆 Try to prioritize items from the 'No Priority' section. This helps code contributors know what to work on
 - Cannot find what you are looking for? 🚲 Sorry, but you can edit this page and ask for it at the bottom :)
  
+## Community resources
 
+### mapwarper.net
+
+This is the central community resource for map scans or pdfs which require georeferencing/warping before it can be added to the map. A free login gives access to uploading new maps and georeferencing existing ones.
+
+**Regional Development Plan for Goa 2021 (RDP-2021)**
+
+https://mapwarper.net/layers/2054
+
+- TMS `https://mapwarper.net/mosaics/tile/2054/{z}/{x}/{y}.png`
+- Google Earth KML `https://mapwarper.net/layers/2054.kml`
+
+The mosaic is made up of over 200 individual pdf map georeferenced on mapwarper by the amche-goa community. The accuracy of georeferencing varies with each individual pdf and can be improved over time with community contribution.
+
+To improve the accuracy of the RDP for a particular panchayat, first locate the correct mapwarper link from the [Goa Reference Map Index sheet](https://docs.google.com/spreadsheets/d/1F_1ntegp-tKhLfwaA4Ygv-cj1NST-fDmqeKuhfl1za8/edit?gid=347636234#gid=347636234). On mapwarper, you can improve the accuracy of the control points in the `Rectify` tab and add details to the `Crop` mask. Saved changes will reflect instantly in the RDP mosaic.
+
+For help georeferencing check the following resources:
+- https://programminghistorian.org/en/lessons/introduction-map-warper
+- https://www.youtube.com/watch?v=EIZj67YgOXE
