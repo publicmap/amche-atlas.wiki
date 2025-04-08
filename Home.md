@@ -25,9 +25,9 @@ Quickest way is with a Github login. It is free and gives access to contribute t
  
 ## Community resources
 
-### mapwarper.net
+### https://mapwarper.net Map Warper 
 
-This is the central community resource for map scans or pdfs which require georeferencing/warping before it can be added to the map. A free login gives access to uploading new maps and georeferencing existing ones.
+ is the central community resource for map scans or pdfs which require georeferencing/warping before it can be added to the map. A free login gives access to uploading new maps and georeferencing existing ones.
 
 **Regional Development Plan for Goa 2021 (RDP-2021)**
 
@@ -43,3 +43,6 @@ To improve the accuracy of the RDP for a particular panchayat, first locate the 
 For help georeferencing check the following resources:
 - https://programminghistorian.org/en/lessons/introduction-map-warper
 - https://www.youtube.com/watch?v=EIZj67YgOXE
+
+
+### https://osm.org OpenStreetMap Project
