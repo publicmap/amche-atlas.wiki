@@ -46,3 +46,5 @@ For help georeferencing check the following resources:
 
 
 ### https://osm.org OpenStreetMap Project
+
+The `Street Map` layer is based on community contributed open map data from the OpenStreetMap Project. To join the OpenStreetMap India community and improve the map of the world visit **https://www.openstreetmap.in/**
