@@ -48,3 +48,12 @@ For help georeferencing check the following resources:
 ### https://osm.org OpenStreetMap Project
 
 The `Street Map` layer is based on community contributed open map data from the OpenStreetMap Project. To join the OpenStreetMap India community and improve the map of the world visit **https://www.openstreetmap.in/**
+
+### https://qgis.org QGIS
+
+QGIS is the industry standard open source GIS software for processing and exploring spatial data available on amche.in. Use these resources to learn more about QGIS and tutorials for specific tasks.
+
+**Courses**
+- [QGIS Tutorials and Tips by Ujjval Gandhi (text)](https://www.qgistutorials.com/en/)
+- [QGIS Complete Course](https://www.youtube.com/watch?v=4yqCiE2Te3A&list=PLX50j2HV43tdkUIiXMMWkGquWh_5I058S)
+- [Add Google map layers using QuickMapService plugin](https://www.youtube.com/watch?v=92dwIZ0DPbo)
