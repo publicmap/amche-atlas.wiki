@@ -22,12 +22,24 @@ Quickest way is with a Github login. It is free and gives access to contribute t
 - Contribute code: 📚 [Readme](https://github.com/publicmap/amche-goa?tab=readme-ov-file#software) then check 🪚 and 📆
 - Triage and prioritize issues for development: 📆 Try to prioritize items from the 'No Priority' section. This helps code contributors know what to work on
 - Cannot find what you are looking for? 🚲 Sorry, but you can edit this page and ask for it at the bottom :)
- 
+
+## Customizing amche.in layers
+
+The layers and data styling on amche.in platform is configured using a single [layer-config.js file](https://github.com/publicmap/amche-goa/blob/main/layer-config.js). These layers can be fully customized by loading an external configuration file using a `?config=<link_to_config_file.js>` url parameter. Add any customized configurations to this list:
+
+- [Bengaluru masterplan with ward and cadastral boundaries](https://amche.in/?config=https://gist.githubusercontent.com/planemad/889e770590ebaa4e6190a33e90b34de7/raw/ac74dd7a502d099549339b54108923050722a611/amche-layer-config.js&layers=streetmap,plot,municipal-wards,bda-masterplan#14.7/12.97714/77.63589)
+
+**Creating a custom layer configuration**
+
+- Make a copy of the content of the sample [layer-config.js](https://gist.githubusercontent.com/planemad/889e770590ebaa4e6190a33e90b34de7/raw/04d3efd2f092bf1075f3255c31488dda31a0f206/amche-layer-config.js) in gist.github.com
+- Customize the layer data sources and styling as required. See http://indianopenmaps.fly.dev for potential data sources and [Mapbox GL JS style spec](https://docs.mapbox.com/style-spec/reference/layers/) for layer styling options.
+- Use the `raw` link for you gist and add it to the amche url. eg `https://amche.in/?config=https://gist.githubusercontent.com/planemad/889e770590ebaa4e6190a33e90b34de7/raw/ac74dd7a502d099549339b54108923050722a611/amche-layer-config.js` [Try it!](https://amche.in/?config=https://gist.githubusercontent.com/planemad/889e770590ebaa4e6190a33e90b34de7/raw/04d3efd2f092bf1075f3255c31488dda31a0f206/amche-layer-config.js&layers=community-maps#14.2/15.60519/73.87311)
+
 ## Community resources
 
 ### https://mapwarper.net Map Warper 
 
- is the central community resource for map scans or pdfs which require georeferencing/warping before it can be added to the map. A free login gives access to uploading new maps and georeferencing existing ones.
+Mapwarper is the central community resource for map scans or pdfs which require georeferencing/warping before it can be added to the map. A free login gives access to uploading new maps and georeferencing existing ones.
 
 **Regional Development Plan for Goa 2021 (RDP-2021)**
 
