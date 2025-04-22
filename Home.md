@@ -23,7 +23,7 @@ Quickest way is with a Github login. It is free and gives access to contribute t
 - Triage and prioritize issues for development: 📆 Try to prioritize items from the 'No Priority' section. This helps code contributors know what to work on
 - Cannot find what you are looking for? 🚲 Sorry, but you can edit this page and ask for it at the bottom :)
 
-## Customizing amche.in layers
+## Custom layer configuration
 
 The layers and data styling on amche.in platform is configured using a single [layer-config.js file](https://github.com/publicmap/amche-goa/blob/main/layer-config.js). These layers can be fully customized by loading an external configuration file using a `?config=<link_to_config_file.js>` url parameter. Add any customized configurations to this list:
 
@@ -52,6 +52,10 @@ The mosaic is made up of over 200 individual pdf map georeferenced on mapwarper 
 
 To improve the accuracy of the RDP for a particular panchayat, first locate the correct mapwarper link from the [Goa Reference Map Index sheet](https://docs.google.com/spreadsheets/d/1F_1ntegp-tKhLfwaA4Ygv-cj1NST-fDmqeKuhfl1za8/edit?gid=347636234#gid=347636234). On mapwarper, you can improve the accuracy of the control points in the `Rectify` tab and add details to the `Crop` mask. Saved changes will reflect instantly in the RDP mosaic.
 
+**amche.in community maps**
+
+Any community contributed maps or scans from mapwarper is collected in [this moscaic](https://mapwarper.net/layers/2157) and is available on amche.in using the [`Community Maps`](https://amche.in/?layers=community-pins,community-maps#13.77/15.60487/73.8681) layer. To submit a map to this collection, open a new [Issue](https://github.com/publicmap/amche-goa/issues) with a link to georeferenced map on mapwarper page and details on why it is relevant to be added.
+
 For help georeferencing check the following resources:
 - https://programminghistorian.org/en/lessons/introduction-map-warper
 - https://www.youtube.com/watch?v=EIZj67YgOXE
@@ -59,7 +63,9 @@ For help georeferencing check the following resources:
 
 ### https://osm.org OpenStreetMap Project
 
-The `Street Map` layer is based on community contributed open map data from the OpenStreetMap Project. To join the OpenStreetMap India community and improve the map of the world visit **https://www.openstreetmap.in/**
+The `Street Map` vector layer is based on community contributed open map data from the OpenStreetMap Project via [Mapbox Streets vector tiles](https://docs.mapbox.com/data/tilesets/reference/mapbox-streets-v8/). To join the OpenStreetMap India community and improve the map of your local area, click `Edit` on **https://osm.org** or visit **https://www.openstreetmap.in/** for more information, 
+
+Any edits to OSM will be reflected in the `Street Map` layer within 2 weeks and instantly on the [`OpenStreetMap`](https://amche.in/?layers=osm#11.83/15.46056/73.86334) layer.
 
 ### https://qgis.org QGIS
 
