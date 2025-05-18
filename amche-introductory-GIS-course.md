@@ -1,0 +1,23 @@
+This course is designed for users with a fundamental knowledge of using a computer and internet to become familiar with creating and adding new data to amche.in
+
+
+## Creating GIS data
+
+- http://geojson.io
+- https://www.openstreetmap.org/#map=7/16.447/76.080
+
+## Downloading GIS data
+
+- All city and village locations from OSM https://overpass-turbo.eu/s/24mF
+- https://github.com/datameet/Municipal_Spatial_Data
+- https://github.com/datameet/maps
+
+## Transforming GIS data
+
+![](https://pbs.twimg.com/media/GrJEnKvWsAEw8Sf?format=jpg&name=small)<br>https://x.com/MashfordMahute/status/1923676132857033147
+
+![](https://pbs.twimg.com/media/GrOqfRWXoAAFR6N?format=jpg&name=small)<br>https://x.com/MashfordMahute/status/1924068935810302098
+
+## Publishing GIS data
+
+See https://github.com/publicmap/amche-goa/wiki#custom-layer-configuration
