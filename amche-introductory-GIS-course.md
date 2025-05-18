@@ -14,6 +14,8 @@ This course is designed for users with a fundamental knowledge of using a comput
 
 ## Transforming GIS data
 
+- http://qgis.org
+
 ![](https://pbs.twimg.com/media/GrJEnKvWsAEw8Sf?format=jpg&name=small)<br>https://x.com/MashfordMahute/status/1923676132857033147
 
 ![](https://pbs.twimg.com/media/GrOqfRWXoAAFR6N?format=jpg&name=small)<br>https://x.com/MashfordMahute/status/1924068935810302098
