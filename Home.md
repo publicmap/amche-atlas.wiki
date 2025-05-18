@@ -6,6 +6,7 @@ Welcome to the amche-goa community wiki! We are largely made up of citizens buil
 - 🪚 https://github.com/publicmap/amche-goa/issues Submit feature requests or report issues
 - 📆 https://github.com/orgs/publicmap/projects/1 Manage project priorities
 - 🚲 **https://github.com/publicmap/amche-goa/wiki/ Explore the community wiki** 
+- 💌 Submit feedback to the team via the [Google form](https://docs.google.com/forms/d/e/1FAIpQLSeOesCSpWU5204WsGcQDzHT5xJe7VXM8h7PQ-JPXTs_RUbNZw/viewform)
 
 ## Start contributing
 
