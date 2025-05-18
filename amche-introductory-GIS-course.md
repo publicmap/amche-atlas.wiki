@@ -1,5 +1,7 @@
 This course is designed for users with a fundamental knowledge of using a computer and internet to become familiar with creating and adding new data to amche.in
 
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/India_OpenStreetMap_data_loading_in_QGIS.gif/330px-India_OpenStreetMap_data_loading_in_QGIS.gif)
+
 ## Background
 
 - https://github.com/mapschool/course/issues
