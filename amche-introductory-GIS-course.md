@@ -1,5 +1,8 @@
 This course is designed for users with a fundamental knowledge of using a computer and internet to become familiar with creating and adding new data to amche.in
 
+## Background
+
+- https://github.com/mapschool/course/issues
 
 ## Creating GIS data
 
