@@ -9,8 +9,8 @@ This course is designed for users with a fundamental knowledge of using a comput
 
 ## Creating GIS data
 
-Read 📖 
-- https://www.maphub.co/blog/a-practical-guide-to-geospatial-data-formats
+
+![](https://www.maphub.co/images/blog/vector%20vs%20raster.png)<br>https://www.maphub.co/blog/a-practical-guide-to-geospatial-data-formats
 
 Try ⛏️ 
 - Create a new geojson http://geojson.io
