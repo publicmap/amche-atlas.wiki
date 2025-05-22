@@ -9,8 +9,12 @@ This course is designed for users with a fundamental knowledge of using a comput
 
 ## Creating GIS data
 
-- http://geojson.io
-- https://www.openstreetmap.org/#map=7/16.447/76.080
+Read 📖 
+- https://www.maphub.co/blog/a-practical-guide-to-geospatial-data-formats
+
+Try ⛏️ 
+- Create a new geojson http://geojson.io
+- Create open map data https://www.openstreetmap.org/#map=7/16.447/76.080
 
 ## Downloading GIS data
 
