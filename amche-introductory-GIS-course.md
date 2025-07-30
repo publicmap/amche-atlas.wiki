@@ -33,3 +33,7 @@ Try ⛏️
 ## Publishing GIS data
 
 See https://github.com/publicmap/amche-goa/wiki#custom-layer-configuration
+
+# Useful Resources
+
+- https://youshouldmakemaps.com
