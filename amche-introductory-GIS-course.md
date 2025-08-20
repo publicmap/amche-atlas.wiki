@@ -3,9 +3,12 @@ This course is designed for users with a fundamental knowledge of using a comput
 ![](https://qgis.org/project/img/create.gif)
 
 
-## Background
+## Fundamentals
 
 - https://github.com/mapschool/course/issues
+
+**Slopes and contours**
+- [Understanding Contour Maps and Elevation Data Collection | Environmental Design Methods Lecture 1](https://www.youtube.com/watch?v=hSGnrUb2SEY) 
 
 ## Creating GIS data
 
