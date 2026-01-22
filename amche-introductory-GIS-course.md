@@ -40,3 +40,8 @@ See https://github.com/publicmap/amche-goa/wiki#custom-layer-configuration
 # Useful Resources
 
 - https://youshouldmakemaps.com
+
+# Advanced
+
+- https://bit.ly/qgis-gee-workshop
+- https://bit.ly/qgis-actions-workshop
