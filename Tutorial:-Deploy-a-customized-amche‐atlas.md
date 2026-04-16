@@ -60,9 +60,10 @@ SETUP:
 5. Confirm the site is running by opening http://localhost:4035 in the browser.
 
 CUSTOMIZATIONS:
-5. Update the map title and site name 
-6. Set the default map view to center on [YOUR LOCATION — e.g. "Bicholim, Goa, India, latitude 15.5918, longitude 74.0000] at zoom level 13
-7. Remove any map layers that are not relevant to my region and keep only the base layers and any layers that cover [YOUR STATE/DISTRICT — e.g. "Goa"]
+5. Update the map title and site name index.html along with any other relevant changes
+6. Set the default map view to center in config/index.atlas.json
+7. Create a new config/<name>.atlas.json with relevant vector and raster layers. See https://indianopenmaps.com/ for map source for India
+8. Add the new atlas to the top of the atlases list in config/index.atlas.json
 
 After each customization step, reload the browser preview at http://localhost:4035 to verify the change looks correct before moving to the next step.
 
