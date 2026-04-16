@@ -1,6 +1,6 @@
 # Customizing Amche Atlas
 
-> **You don't need to be a programmer to do this.** This guide walks you through creating your own customized version of the [[amche-atlas](https://github.com/publicmap/amche-atlas)](https://github.com/publicmap/amche-atlas) map platform and publishing it live on the internet — for free.
+> **You don't need to be a programmer to do this.** This guide walks you through creating your own customized version of the [amche-atlas](https://github.com/publicmap/amche-atlas) map platform and publishing it live on the internet — for free.
 
 ---
 
@@ -8,7 +8,7 @@
 
 Amche Atlas is a free, open-source interactive map platform built for exploring local spatial data — land use zones, ward boundaries, roads, environmental layers, and more. It runs entirely in a web browser and is designed to be easy to set up, customize, and share.
 
-The live version is at **[[amche.in](https://amche.in/)](https://amche.in)**.
+The live version is at **[amche.in](https://amche.in/)**.
 
 ---
 
@@ -16,7 +16,7 @@ The live version is at **[[amche.in](https://amche.in/)](https://amche.in)**.
 
 By the end of this guide you will have:
 - Your own copy of the atlas, customized to your needs
-- A live public URL at `https://<your_github_username>.github.io/amche-atlas`
+- A live public URL at `https://<your_github_username>.github.io/amche-atlas` or your own custom domain
 
 ---
 
