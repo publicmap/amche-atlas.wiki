@@ -39,13 +39,13 @@ Google Antigravity is a free AI-powered coding tool made by Google. It can read 
 Open Google Antigravity and start a **new empty workspace** (you don't need to open any folder first — the agent will handle cloning the project). Then paste the following prompt into the **Agent** panel, filling in the parts marked in `[SQUARE BRACKETS]`:
 
 ```
-Please help me set up and customize the amche-atlas project from scratch. Here are all the steps I need you to complete, one by one:
+I am a total n00b with coding and do not know what html is or what it means to deploy a site. Please help me set up and customize the amche-atlas project from scratch. Here are all the steps I need you to complete, one by one:
 
 SETUP:
-1. Check if Node.js is installed by running `node -v` in the terminal. If it is not installed or gives an error, download and install the LTS version from https://nodejs.org and verify it works.
+1. Check if Node.js is installed by running `node -v` or `nvm -v` in the terminal. If it is not installed or gives an error, download and install the LTS version from https://nodejs.org and verify it works.
 2. Clone the amche-atlas repository from https://github.com/publicmap/amche-atlas into a new folder called "amche-atlas" on my Desktop (or home directory if Desktop is not available).
 3. Open a terminal in that folder, run `npm install` to install dependencies, then run `npm start` to launch the local preview server.
-4. Confirm the site is running by opening http://localhost:5173 in the browser.
+4. Confirm the site is running by opening http://localhost:4035 in the browser.
 
 CUSTOMIZATIONS:
 5. Update the map title and site name to "[YOUR AREA NAME] Atlas" — for example "Bicholim Community Atlas"
@@ -58,11 +58,12 @@ If anything goes wrong at any step, stop and explain what happened before contin
 ```
 
 > **Tips for best results:**
+> - Watch Antigravity for prompts to give it permission to run commands on your local system. This is will be blue color `Yes`|`Accept` buttons
 > - Fill in your actual location details before sending — the more specific you are, the better the result
 > - The agent will ask for your approval before running terminal commands — review each one and click **Allow** if it looks right
 > - If a step fails, just tell the agent: *"That didn't work, here is the error: [paste error message]. Please try a different approach."*
 > - If a customization looks wrong, say: *"Please revert that last change and try again"*
-> - Once `npm start` is running, you can reload **`http://localhost:5173`** in your browser at any time to preview the latest version
+> - Once `npm start` is running, you can reload **`http://localhost:4035`** in your browser at any time to preview the latest version
 
 ---
 
