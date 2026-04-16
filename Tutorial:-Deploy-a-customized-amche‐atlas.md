@@ -32,6 +32,12 @@ Google Antigravity is a free AI-powered coding tool made by Google. It can read 
 2. Install it and sign in with your Google account
 3. When prompted to choose a mode, select **Agent-assisted development** — this keeps you in control while letting the AI do the work
 
+### Step 2 — Setup Mapbox account for Map APIs
+
+1. Signup for a free account on www.mapbox.com . A credit card may be required but will be charged only if usage exceeds 100k hits/month
+2. Activate account and login
+3. Copy your **MAPBOX_ACCESS_TOKEN** and paste it in the prompt in step 2
+
 ---
 
 ### Step 2 — Use one prompt to set everything up and customize
@@ -39,16 +45,20 @@ Google Antigravity is a free AI-powered coding tool made by Google. It can read 
 Open Google Antigravity and start a **new empty workspace** (you don't need to open any folder first — the agent will handle cloning the project). Then paste the following prompt into the **Agent** panel, filling in the parts marked in `[SQUARE BRACKETS]`:
 
 ```
+- The name of my atlas is [My Awesome Map Atlas] and is focused on [My Awesome Neighbourhood/Hometown/Country Name]
+- My MAPBOX_ACCESS_TOKEN is [MAPBOX_ACCESS_TOKEN]
+
 I am a total n00b with coding and do not know what html is or what it means to deploy a site. Please help me set up and customize the amche-atlas project from scratch. Here are all the steps I need you to complete, one by one:
 
 SETUP:
 1. Check if Node.js is installed by running `node -v` or `nvm -v` in the terminal. If it is not installed or gives an error, download and install the LTS version from https://nodejs.org and verify it works.
 2. Clone the amche-atlas repository from https://github.com/publicmap/amche-atlas into a new folder called "amche-atlas" on my Desktop (or home directory if Desktop is not available).
-3. Open a terminal in that folder, run `npm install` to install dependencies, then run `npm start` to launch the local preview server.
-4. Confirm the site is running by opening http://localhost:4035 in the browser.
+3. Update the 
+4. Open a terminal in that folder, run `npm install` to install dependencies, then run `npm start` to launch the local preview server.
+5. Confirm the site is running by opening http://localhost:4035 in the browser.
 
 CUSTOMIZATIONS:
-5. Update the map title and site name to "[YOUR AREA NAME] Atlas" — for example "Bicholim Community Atlas"
+5. Update the map title and site name 
 6. Set the default map view to center on [YOUR LOCATION — e.g. "Bicholim, Goa, India, latitude 15.5918, longitude 74.0000] at zoom level 13
 7. Remove any map layers that are not relevant to my region and keep only the base layers and any layers that cover [YOUR STATE/DISTRICT — e.g. "Goa"]
 
