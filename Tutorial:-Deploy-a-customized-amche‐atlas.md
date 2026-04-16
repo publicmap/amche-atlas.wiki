@@ -28,7 +28,7 @@ This part lets you preview your changes on your own computer before publishing t
 
 Google Antigravity is a free AI-powered coding tool made by Google. It can read your project, run terminal commands, and make changes using plain English instructions — no coding experience needed.
 
-1. Go to **[[antigravity.google](https://antigravity.google/)](https://antigravity.google)** and download the app for your operating system (Mac, Windows, or Linux)
+1. Go to **[antigravity.google](https://antigravity.google/)** and download the app for your operating system (Mac, Windows, or Linux)
 2. Install it and sign in with your Google account
 3. When prompted to choose a mode, select **Agent-assisted development** — this keeps you in control while letting the AI do the work
 
