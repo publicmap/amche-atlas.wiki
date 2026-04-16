@@ -32,6 +32,8 @@ Google Antigravity is a free AI-powered coding tool made by Google. It can read 
 2. Install it and sign in with your Google account
 3. When prompted to choose a mode, select **Agent-assisted development** — this keeps you in control while letting the AI do the work
 
+---
+
 ### Step 2 — Setup Mapbox account for Map APIs
 
 1. Signup for a free account on www.mapbox.com . A credit card may be required but will be charged only if usage exceeds 100k hits/month
@@ -40,7 +42,7 @@ Google Antigravity is a free AI-powered coding tool made by Google. It can read 
 
 ---
 
-### Step 2 — Use one prompt to set everything up and customize
+### Step 3 — Use one prompt to set everything up and customize
 
 Open Google Antigravity and start a **new empty workspace** (you don't need to open any folder first — the agent will handle cloning the project). Then paste the following prompt into the **Agent** panel, filling in the parts marked in `[SQUARE BRACKETS]`:
 
